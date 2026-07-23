@@ -28,7 +28,9 @@ jobs:
     - name: Build docker image
       run: |
         docker image build -t vemiliogp/docker-graphql:0.0.2 .
+        docker image build -t vemiliogp/docker-graphql:latest .
         
     - name: Push docker image
       run: |
         docker image push vemiliogp/docker-graphql:0.0.2
+        docker image push vemiliogp/docker-graphql:latest
